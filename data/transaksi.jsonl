@@ -1,0 +1,5 @@
+{"id_transaksi":"KOP-T001","kode_menu":"M01","waktu":"2026-12-20T04:00:10Z","jumlah":1,"status":"sukses","pembayaran":"tunai","gerai":"A","kasir":"K01","jenis_pesanan":"bungkus","sesi":"latihan"}
+{"id_transaksi":"KOP-T002","kode_menu":"M02","waktu":"2026-12-20T04:01:05Z","jumlah":2,"status":"sukses","pembayaran":"tunai","gerai":"A","kasir":"K01","jenis_pesanan":"bungkus","sesi":"latihan"}
+{"id_transaksi":"KOP-T001","kode_menu":"M01","waktu":"2026-12-20T04:00:10Z","jumlah":1,"status":"sukses","pembayaran":"tunai","gerai":"A","kasir":"K01","jenis_pesanan":"bungkus","sesi":"latihan"}
+{"id_transaksi":"KOP-T003","kode_menu":"M01","waktu":"2026-12-20T04:01:15Z","jumlah":-1,"status":"sukses","pembayaran":"tunai","gerai":"A","kasir":"K01","jenis_pesanan":"bungkus","sesi":"latihan"}
+{"id_transaksi":"KOP-T004","kode_menu":"M01","waktu":"2026-12-20T04:01:20Z","jumlah":1,"status":"gagal","pembayaran":"QRIS","gerai":"A","kasir":"K01","jenis_pesanan":"bungkus","sesi":"latihan"}

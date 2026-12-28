@@ -1,0 +1,29 @@
+# Environment & kredensial lokal
+.env
+.env.local
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Spark / data lokal sementara
+checkpoints/
+spark-warehouse/
+derby.log
+metastore_db/
+*.parquet
+*.orc
+
+# Log besar & dump uji beban (simpan ringkasan/sampel kecil saja bila perlu)
+logs/*.log
+logs/*.out
+
+# OS & editor
+.DS_Store
+.vscode/
+.idea/
