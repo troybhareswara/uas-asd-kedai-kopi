@@ -16,7 +16,10 @@ KAFKA_CONTAINER="$1"
 TOPIC="${2:-kopi_uji}"
 BOOTSTRAP="${3:-localhost:9092}"
 
-if docker exec "${KAFKA_CONTAINER}" which kafka-topics.sh >/dev/null 2>&1; then
+if docker exec "${KAFKA_CONTAINER}" test -x /opt/kafka/bin/kafka-topics.sh >/dev/null 2>&1; then
+  TOPICS_CMD="/opt/kafka/bin/kafka-topics.sh"
+  CONSUMER_CMD="/opt/kafka/bin/kafka-console-consumer.sh"
+elif docker exec "${KAFKA_CONTAINER}" which kafka-topics.sh >/dev/null 2>&1; then
   TOPICS_CMD="kafka-topics.sh"
   CONSUMER_CMD="kafka-console-consumer.sh"
 elif docker exec "${KAFKA_CONTAINER}" which kafka-topics >/dev/null 2>&1; then
