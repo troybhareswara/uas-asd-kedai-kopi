@@ -1,0 +1,7 @@
+NAME                IMAGE                               COMMAND                  SERVICE        CREATED              STATUS                        PORTS
+kopi-clickhouse     clickhouse/clickhouse-server:24.8   "/entrypoint.sh"         clickhouse     About a minute ago   Up About a minute (healthy)   0.0.0.0:8123->8123/tcp, [::]:8123->8123/tcp, 0.0.0.0:9009->9000/tcp, [::]:9009->9000/tcp
+kopi-iceberg-rest   tabulario/iceberg-rest:1.6.0        "java -jar iceberg-r…"   iceberg-rest   About a minute ago   Up About a minute             0.0.0.0:8181->8181/tcp, [::]:8181->8181/tcp
+kopi-kafka          apache/kafka:3.9.0                  "/__cacert_entrypoin…"   kafka          41 seconds ago       Up 40 seconds (healthy)       0.0.0.0:9092->9092/tcp, [::]:9092->9092/tcp
+kopi-metabase       metabase/metabase:latest            "/app/run_metabase.sh"   metabase       About a minute ago   Up About a minute             0.0.0.0:3030->3000/tcp, [::]:3030->3000/tcp
+kopi-minio          pgsty/minio:latest                  "/usr/bin/docker-ent…"   minio          About a minute ago   Up About a minute (healthy)   0.0.0.0:9000-9001->9000-9001/tcp, [::]:9000-9001->9000-9001/tcp
+kopi-spark          apache/spark:3.5.3                  "/opt/entrypoint.sh …"   spark          41 seconds ago       Up 34 seconds                 0.0.0.0:7077->7077/tcp, [::]:7077->7077/tcp, 0.0.0.0:8081->8080/tcp, [::]:8081->8080/tcp
