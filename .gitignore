@@ -27,3 +27,7 @@ logs/*.out
 .DS_Store
 .vscode/
 .idea/
+
+# Modul panduan internal tim (dibagikan via WhatsApp, jangan push ke GitHub)
+docs/Modul-Pengerjaan-UAS-KOP.pdf
+
